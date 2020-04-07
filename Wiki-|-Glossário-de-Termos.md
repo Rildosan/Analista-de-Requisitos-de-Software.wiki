@@ -8,7 +8,9 @@
 - História do Usuário
 - Especificação por Exemplo
 - Usuários
+- Features
 - Gerente de Produto
 - Dono do Negócio
 - Equipe Ágil
-- Squad
+- Requisitos Funcionais
+- Requisitos Não Funcionais
